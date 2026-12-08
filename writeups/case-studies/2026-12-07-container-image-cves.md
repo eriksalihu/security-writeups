@@ -2,7 +2,7 @@
 title: "Twelve HIGH vulnerabilities the dependency audit could not see"
 date: 2026-12-07
 category: case-study
-status: draft
+status: published
 repository: https://github.com/eriksalihu/devsecops-pipeline
 ---
 
