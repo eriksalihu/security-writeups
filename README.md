@@ -32,6 +32,7 @@ Each writeup is a Markdown file that starts from a template in [templates/](temp
 
 - [lab-writeup.md](templates/lab-writeup.md): summary, scope and authorization, walkthrough, detection and defence, lessons.
 - [case-study.md](templates/case-study.md): summary, what happened, fix, lessons, open items.
+- [example-lab-writeup.md](templates/example-lab-writeup.md): a **fictional** worked example of a finished lab writeup, to show the level of detail. It is not a lab that was done.
 
 A short front-matter block at the top records the date, category, status (`draft` or `published`) and, for labs, the platform, link and difficulty.
 
