@@ -5,7 +5,7 @@ Writeups of security labs and short case studies of real findings in my own proj
 ![CI](https://github.com/eriksalihu/security-writeups/actions/workflows/ci.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 
-> **Status:** two case studies (drafts, under review) and the tooling are here. Lab writeups are added only after the lab has really been done, so that section is empty for now.
+> **Status:** two published case studies and the tooling are here. Lab writeups are added only after the lab has really been done, so that section is empty for now.
 
 ## Writeups
 
