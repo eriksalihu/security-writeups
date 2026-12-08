@@ -132,6 +132,15 @@ def test_secrets_fail(tmp_path, secret, name):
     assert any(name in e for e in report.errors)
 
 
+def test_output_never_echoes_the_secret(tmp_path, capsys):
+    """Messages name the kind of secret and the line, never the secret itself."""
+    secret = "gh" + "p_" + "Z" * 36
+    assert main([str(write(tmp_path, CASE_STUDY + f"\n{secret}\n"))]) == 1
+    out = capsys.readouterr().out
+    assert "GitHub token" in out
+    assert secret not in out
+
+
 def test_hash_is_a_warning_not_an_error(tmp_path):
     report = check_file(write(tmp_path, CASE_STUDY + "\n5f4dcc3b5aa765d61d8327deb882cf99\n"))
     assert report.errors == []
