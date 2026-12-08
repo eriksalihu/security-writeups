@@ -2,7 +2,7 @@
 title: "Triaging the first CodeQL alerts: one fix, three dismissals"
 date: 2026-12-08
 category: case-study
-status: draft
+status: published
 repository: https://github.com/eriksalihu/web-security-scanner
 ---
 
